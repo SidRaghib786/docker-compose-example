@@ -1,1 +1,3 @@
-# docker-compose-example
+docker-compose-example
+Docker Compose Example
+
